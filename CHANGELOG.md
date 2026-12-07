@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.2.0 — 2026-12-08
+
+- Adds numeric parity with explicit absolute and relative tolerances and native preprocessing/action-boundary comparison.
+- Validates fixed action-chunk schedules and records predicted and planned horizons.
+- Adds optional model-neutral task-conditioning fields and input identity evidence.
+- Validates each dispatched action vector using the existing action contract.
+- Declares recurrent state-update semantics, enforces observation ingest lifecycle, and adds controlled history-dependence probes.
+- Preserves the public model-neutral adapter API; native benchmark and physical action semantics still require independent qualification.
+
 ## 0.1.1 — 2026-11-13
 
 - Standardizes the public brand as ReVa.
